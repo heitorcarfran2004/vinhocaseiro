@@ -8,9 +8,9 @@
    ============================================================ */
 window.PRECO = { basico: '17,90', completo: '27,90', ancora: '47', saida: '9,90' };
 window.CHECKOUT = {
-  basico:   'TROCAR-CHECKOUT-BASICO',     // Wiapy, R$ 17,90 (as 100 receitas)
-  completo: 'TROCAR-CHECKOUT-COMPLETO',   // Wiapy, R$ 27,90 (receitas + 3 bônus)
-  back:     'TROCAR-CHECKOUT-SAIDA'       // Wiapy, R$ 9,90 (só no botão da /promo)
+  basico:   'https://pay.wiapy.com/d4s4X7oCxwu',     // Wiapy, R$ 17,90 (as 100 receitas)
+  completo: 'https://pay.wiapy.com/QEzZ1Sbuld',   // Wiapy, R$ 27,90 (receitas + 3 bônus)
+  back:     'https://pay.wiapy.com/CanqsGtcmyj'       // Wiapy, R$ 9,90 (só no botão da /promo)
 };
 window.PIXEL_META_ID = 'TROCAR-PIXEL-META';
 window.UTMIFY_PIXEL_ID = 'TROCAR-UTMIFY';
